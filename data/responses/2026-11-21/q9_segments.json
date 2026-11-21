@@ -1,0 +1,47 @@
+{
+  "id": "q9_segments",
+  "question": "How do these behaviours differ across user segments?",
+  "summary": "They placed an order for a saree which they had to wear to an event on 12th Oct. Placed the order on 27th Sept\u201926 and their order is still not here as they type this on 15th Oct\u201926. Still waited thinking it was\u2026",
+  "sub_themes": [
+    {
+      "sub_theme_id": "q9_segments_fabric_quality_doubt",
+      "question_id": "q9_segments",
+      "name": "Fabric quality doubt",
+      "share_of_bucket": 1.0,
+      "source_diversity": 2,
+      "sources": [
+        "app_store",
+        "reddit"
+      ],
+      "frequency": "high",
+      "severity": "high",
+      "impact_rank": 1,
+      "impact_score": 0.9,
+      "segment_skew": [
+        "repeat"
+      ],
+      "paraphrased_examples": [
+        "They placed an order for a saree which they had to wear to an event on 12th Oct. Placed the order on 27th Sept\u201926 and their order is still not here as they type this on 15th Oct\u201926. Still waited thinking it was\u2026"
+      ],
+      "hypothesis": "Fabric quality doubt may delay 30-day wishlist conversion.",
+      "interview_probes": [
+        "When you saved something recently, did fabric quality doubt come up?"
+      ],
+      "chunk_ids": [
+        "dbf1ca35-84c4-5b82-8c66-7e9a3dd0dbe1",
+        "9e6e7daf-52b2-5917-ba61-53f08d0d2686",
+        "50f8be3b-f901-553c-9c09-d6b3a8be0293"
+      ]
+    }
+  ],
+  "implications": [
+    "First-time vs repeat buyers and category (ethnic, western, footwear) change the doubt. Segment-aware fit help on saved items would lift 30-day purchase unevenly."
+  ],
+  "interview_probes": [
+    "When you saved something recently, did fabric quality doubt come up?"
+  ],
+  "confidence": "medium",
+  "data_gaps": "",
+  "evidence_count": 3,
+  "themes_count": 1
+}

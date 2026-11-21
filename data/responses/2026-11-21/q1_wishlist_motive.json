@@ -1,0 +1,52 @@
+{
+  "id": "q1_wishlist_motive",
+  "question": "Why do users add fashion products to their wishlist?",
+  "summary": "Hi Nykaa, You literally spill the beans about their cart and wishlist with other customers out there, while they check out the products, which you need to really change this attitude. It's their honest opinion and\u2026",
+  "sub_themes": [
+    {
+      "sub_theme_id": "q1_wishlist_motive_other",
+      "question_id": "q1_wishlist_motive",
+      "name": "Other",
+      "share_of_bucket": 1.0,
+      "source_diversity": 3,
+      "sources": [
+        "app_store",
+        "play_store",
+        "reddit"
+      ],
+      "frequency": "high",
+      "severity": "low",
+      "impact_rank": 1,
+      "impact_score": 0.79,
+      "segment_skew": [
+        "repeat"
+      ],
+      "paraphrased_examples": [
+        "Hi Nykaa, You literally spill the beans about their cart and wishlist with other customers out there, while they check out the products, which you need to really change this attitude. It's their honest opinion and\u2026",
+        "Summer Dress Reccos. Summer Dresses straight from their wishlist. All of them are available on Nykaa Fashion",
+        "UNWORN Cider Mini Dress. Hello, they purchased a dress from Nykaa Fashion in July (size L) and have lost some weight since then. The dress is unworn with the tags intact. they purchased it for 4.5K, selling for 3K.\u2026"
+      ],
+      "hypothesis": "Other may delay 30-day wishlist conversion.",
+      "interview_probes": [
+        "When you saved something recently, did other come up?"
+      ],
+      "chunk_ids": [
+        "0ace7dd5-17d0-5927-b767-27ce62df59ad",
+        "6ff4c636-ddc7-525c-a30f-be02932a5ef1",
+        "10ef4705-0b54-5cfd-b164-9042a474b2c6",
+        "0cf78cd3-a4e4-51bb-a19c-baabe2d2ca34",
+        "dbf1ca35-84c4-5b82-8c66-7e9a3dd0dbe1"
+      ]
+    }
+  ],
+  "implications": [
+    "People save to style later, compare, or wait for the right moment. Surfacing the original save reason on return-to-wishlist would likely lift 30-day conversion without making items cheaper."
+  ],
+  "interview_probes": [
+    "When you saved something recently, did other come up?"
+  ],
+  "confidence": "medium",
+  "data_gaps": "",
+  "evidence_count": 5,
+  "themes_count": 1
+}
