@@ -1,0 +1,104 @@
+{
+  "run_date": "2026-12-02",
+  "finished_at": "2026-12-02T00:35:32.912401+00:00",
+  "corpus_target": 400,
+  "corpus_total": 113,
+  "corpus_target_met": false,
+  "sources": [
+    {
+      "source": "play_store",
+      "records_fetched": 800,
+      "records_saved": 78,
+      "records_skipped": 545,
+      "output_path": "/home/runner/work/NYKAA_AIDiscoveryEngine/NYKAA_AIDiscoveryEngine/data/raw/play_store/2026-12-02/documents.jsonl",
+      "errors": [],
+      "metadata": {
+        "filter_stats": {
+          "input_count": 623,
+          "output_count": 78,
+          "rejected_time": 0,
+          "rejected_length": 124,
+          "rejected_language": 0,
+          "rejected_keyword": 418,
+          "rejected_spam": 0,
+          "rejected_competitor": 3,
+          "rejected_exact_duplicate": 0,
+          "rejected_near_duplicate": 0,
+          "rejected_cap": 0,
+          "pii_stripped": 1,
+          "time_window_months": 12,
+          "total_rejected": 545
+        }
+      },
+      "finished_at": "2026-12-02T00:33:12.983576+00:00"
+    },
+    {
+      "source": "app_store",
+      "records_fetched": 500,
+      "records_saved": 25,
+      "records_skipped": 440,
+      "output_path": "/home/runner/work/NYKAA_AIDiscoveryEngine/NYKAA_AIDiscoveryEngine/data/raw/app_store/2026-12-02/documents.jsonl",
+      "errors": [],
+      "metadata": {
+        "filter_stats": {
+          "input_count": 245,
+          "output_count": 25,
+          "rejected_time": 0,
+          "rejected_length": 39,
+          "rejected_language": 0,
+          "rejected_keyword": 180,
+          "rejected_spam": 0,
+          "rejected_competitor": 1,
+          "rejected_exact_duplicate": 0,
+          "rejected_near_duplicate": 0,
+          "rejected_cap": 0,
+          "pii_stripped": 0,
+          "time_window_months": 24,
+          "total_rejected": 220
+        }
+      },
+      "finished_at": "2026-12-02T00:33:14.765751+00:00"
+    },
+    {
+      "source": "reddit",
+      "records_fetched": 114,
+      "records_saved": 10,
+      "records_skipped": 60,
+      "output_path": "/home/runner/work/NYKAA_AIDiscoveryEngine/NYKAA_AIDiscoveryEngine/data/raw/reddit/2026-12-02/documents.jsonl",
+      "errors": [
+        "reddit query '\"Nykaa Fashion\" size': HTTPSConnectionPool(host='api.pullpush.io', port=443): Read timed out. (read timeout=40)"
+      ],
+      "metadata": {
+        "filter_stats": {
+          "input_count": 28,
+          "output_count": 10,
+          "rejected_time": 6,
+          "rejected_length": 0,
+          "rejected_language": 0,
+          "rejected_keyword": 11,
+          "rejected_spam": 0,
+          "rejected_competitor": 1,
+          "rejected_exact_duplicate": 0,
+          "rejected_near_duplicate": 0,
+          "rejected_cap": 0,
+          "pii_stripped": 0,
+          "time_window_months": 24,
+          "total_rejected": 18
+        }
+      },
+      "finished_at": "2026-12-02T00:35:32.912347+00:00"
+    }
+  ],
+  "totals": {
+    "records_fetched": 1414,
+    "records_saved": 113,
+    "records_skipped": 1045,
+    "errors": 1
+  },
+  "limitations": [
+    "forum HTML scrape deferred (ToS / robots.txt)",
+    "youtube skipped unless YOUTUBE_API_KEY is set and adapter enabled",
+    "twitter_x / quora / login walls deferred",
+    "keyword prefilter is recall-only; LLM relevance is Phase 2"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "q10_unmet_needs",
+  "question": "What unmet needs emerge consistently across many independent sources?",
+  "summary": "They placed an order for a saree which they had to wear to an event on 12th Oct. Placed the order on 27th Sept\u201926 and their order is still not here as they type this on 15th Oct\u201926. Still waited thinking it was\u2026",
+  "sub_themes": [
+    {
+      "sub_theme_id": "q10_unmet_needs_fabric_quality_doubt",
+      "question_id": "q10_unmet_needs",
+      "name": "Fabric quality doubt",
+      "share_of_bucket": 0.273,
+      "source_diversity": 3,
+      "sources": [
+        "app_store",
+        "play_store",
+        "reddit"
+      ],
+      "frequency": "high",
+      "severity": "high",
+      "impact_rank": 1,
+      "impact_score": 0.745,
+      "segment_skew": [],
+      "paraphrased_examples": [
+        "They placed an order for a saree which they had to wear to an event on 12th Oct. Placed the order on 27th Sept\u201926 and their order is still not here as they type this on 15th Oct\u201926. Still waited thinking it was\u2026"
+      ],
+      "hypothesis": "Recurs across independent sources. Treat as a high-confidence unmet need.",
+      "interview_probes": [
+        "Have you seen this same gap on more than one channel?"
+      ],
+      "chunk_ids": [
+        "dbf1ca35-84c4-5b82-8c66-7e9a3dd0dbe1",
+        "9e6e7daf-52b2-5917-ba61-53f08d0d2686",
+        "50f8be3b-f901-553c-9c09-d6b3a8be0293",
+        "45a9d25a-eb2a-59a5-b7dd-06815ca997f4",
+        "265a07e8-3ac2-5968-89f6-f9661cfdda02",
+        "0cf78cd3-a4e4-51bb-a19c-baabe2d2ca34"
+      ]
+    }
+  ],
+  "implications": [
+    "The same gap appearing across three or more independent sources is a high-confidence unmet need. Fix that cross-source friction first."
+  ],
+  "interview_probes": [
+    "Have you seen this same gap on more than one channel?"
+  ],
+  "confidence": "medium",
+  "data_gaps": "",
+  "evidence_count": 6,
+  "themes_count": 1
+}

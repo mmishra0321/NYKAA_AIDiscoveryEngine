@@ -1,0 +1,20 @@
+{
+  "logistics_noise": 46,
+  "other": 45,
+  "wishlist_signal": 22,
+  "by_source": {
+    "play_store": {
+      "logistics_noise": 34,
+      "other": 32
+    },
+    "app_store": {
+      "logistics_noise": 10,
+      "other": 10
+    },
+    "reddit": {
+      "logistics_noise": 2,
+      "other": 3
+    }
+  },
+  "note": "logistics_noise and other are excluded from Q1\u2013Q10."
+}

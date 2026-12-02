@@ -1,0 +1,77 @@
+{
+  "id": "q6_off_platform",
+  "question": "What information do users seek outside Nykaa Fashion before purchasing?",
+  "summary": "Seeking Growth Co-Founder / Operator for Premium Streetwear Brand (\u20b95L - \u20b925L Investment for 5-10% Equity). Hello folks, they recently launched an independent, premium Indian streetwear brand. We specialise in\u2026",
+  "sub_themes": [
+    {
+      "sub_theme_id": "q6_off_platform_youtube_haul",
+      "question_id": "q6_off_platform",
+      "name": "YouTube / haul research before convert",
+      "share_of_bucket": 0.6,
+      "source_diversity": 2,
+      "sources": [
+        "play_store",
+        "reddit"
+      ],
+      "frequency": "high",
+      "severity": "medium",
+      "impact_rank": 1,
+      "impact_score": 0.78,
+      "segment_skew": [],
+      "paraphrased_examples": [
+        "Extremely bad experience..not once but multiple times. One should never buy from Nykaa. they would write on social media and make a video of their bad experience and upload it on their YouTube channel, instagram,\u2026",
+        "Seeking Growth Co-Founder / Operator for Premium Streetwear Brand (\u20b95L - \u20b925L Investment for 5-10% Equity). Hello folks, they recently launched an independent, premium Indian streetwear brand. We specialise in\u2026",
+        "Seeking Growth Co-Founder / Operator for Premium Streetwear Brand (\u20b95L - \u20b925L Investment for 5-10% Equity). Hello folks, they recently launched **Ola Le'ale'a** (\"**Fun Life**\" in Hawaiian). We are an independent,\u2026"
+      ],
+      "hypothesis": "YouTube / haul research before convert may delay 30-day wishlist conversion.",
+      "interview_probes": [
+        "When you saved something recently, did youtube / haul research before convert come up?"
+      ],
+      "chunk_ids": [
+        "b3d0c90d-15a4-5ed2-8d9d-9172bee7f305",
+        "a010c0b4-763e-581f-84e5-bef535493718",
+        "8884faa4-a6be-5b22-bd76-dde7500298a5"
+      ]
+    },
+    {
+      "sub_theme_id": "q6_off_platform_other",
+      "question_id": "q6_off_platform",
+      "name": "Other",
+      "share_of_bucket": 0.4,
+      "source_diversity": 1,
+      "sources": [
+        "reddit"
+      ],
+      "frequency": "high",
+      "severity": "low",
+      "impact_rank": 2,
+      "impact_score": 0.457,
+      "segment_skew": [
+        "occasion_shopper",
+        "repeat"
+      ],
+      "paraphrased_examples": [
+        "Instagram Account Permanently Disabled for False Reasons. Legal Remedies in India. Priya Menon, a content creator based in Pune, had spent nearly six years building an Instagram presence of over 15,000 followers.\u2026"
+      ],
+      "hypothesis": "Other may delay 30-day wishlist conversion.",
+      "interview_probes": [
+        "When you saved something recently, did other come up?"
+      ],
+      "chunk_ids": [
+        "50f8be3b-f901-553c-9c09-d6b3a8be0293",
+        "45a9d25a-eb2a-59a5-b7dd-06815ca997f4"
+      ]
+    }
+  ],
+  "implications": [
+    "YouTube, Instagram, and friends are checked before converting a save. In-app proof such as hauls and try-ons should be reachable from the wishlist."
+  ],
+  "interview_probes": [
+    "When you saved something recently, did youtube / haul research before convert come up?",
+    "When you saved something recently, did other come up?"
+  ],
+  "confidence": "medium",
+  "data_gaps": "",
+  "evidence_count": 5,
+  "themes_count": 2
+}

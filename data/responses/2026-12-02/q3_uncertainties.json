@@ -1,0 +1,88 @@
+{
+  "id": "q3_uncertainties",
+  "question": "What uncertainties remain after users have identified a product they like?",
+  "summary": "They placed an order for a saree which they had to wear to an event on 12th Oct. Placed the order on 27th Sept\u201926 and their order is still not here as they type this on 15th Oct\u201926. Still waited thinking it was\u2026",
+  "sub_themes": [
+    {
+      "sub_theme_id": "q3_uncertainties_other",
+      "question_id": "q3_uncertainties",
+      "name": "Other",
+      "share_of_bucket": 0.667,
+      "source_diversity": 3,
+      "sources": [
+        "app_store",
+        "play_store",
+        "reddit"
+      ],
+      "frequency": "high",
+      "severity": "low",
+      "impact_rank": 1,
+      "impact_score": 0.79,
+      "segment_skew": [],
+      "paraphrased_examples": [
+        "Seeing lots of negative reviews here. Not sure about the others, but for me they got their product luckily delivered before time without any issues. they had to order here as their favourite product wasn't listed on\u2026",
+        "They am extremely disappointed with the way their replacement request has been handled. they requested a replacement for their black jeans (Size 32 to Size 34) on 9 June, and despite waiting for more than a month,\u2026",
+        "They have purchased a kurta pant dress in size S and later they was not given the option to replace it with size M through the app. It used to show out of stock in the app and in the same app it used to show size M\u2026"
+      ],
+      "hypothesis": "Other may delay 30-day wishlist conversion.",
+      "interview_probes": [
+        "When you saved something recently, did other come up?"
+      ],
+      "chunk_ids": [
+        "77ed6977-8cf5-5a5a-b46e-da14387b136a",
+        "85450465-dc40-56b3-b728-ecac234e75a7",
+        "dac7282c-2229-57f5-b02e-8f1faf1d7076",
+        "8d66b367-52cb-5055-9372-f101437e8aac",
+        "e5e2327e-321d-51f6-80b4-357513e03bef",
+        "2012b34f-8eb4-53fc-a899-8032144af014",
+        "a010c0b4-763e-581f-84e5-bef535493718",
+        "8884faa4-a6be-5b22-bd76-dde7500298a5"
+      ]
+    },
+    {
+      "sub_theme_id": "q3_uncertainties_fabric_quality_doubt",
+      "question_id": "q3_uncertainties",
+      "name": "Fabric quality doubt",
+      "share_of_bucket": 0.333,
+      "source_diversity": 2,
+      "sources": [
+        "app_store",
+        "reddit"
+      ],
+      "frequency": "high",
+      "severity": "high",
+      "impact_rank": 2,
+      "impact_score": 0.7,
+      "segment_skew": [
+        "occasion_shopper",
+        "repeat"
+      ],
+      "paraphrased_examples": [
+        "They placed an order for a saree which they had to wear to an event on 12th Oct. Placed the order on 27th Sept\u201926 and their order is still not here as they type this on 15th Oct\u201926. Still waited thinking it was\u2026",
+        "A terrible experience with Nykaa. they ordered UK size 9.5 but received UK size 7. they raised a complaint, and even the replacement arrived in the same wrong size! After 15 days of emails, follow-ups, and\u2026",
+        "Instagram Account Permanently Disabled for False Reasons. Legal Remedies in India. Priya Menon, a content creator based in Pune, had spent nearly six years building an Instagram presence of over 15,000 followers.\u2026"
+      ],
+      "hypothesis": "Fabric quality doubt may delay 30-day wishlist conversion.",
+      "interview_probes": [
+        "When you saved something recently, did fabric quality doubt come up?"
+      ],
+      "chunk_ids": [
+        "dbf1ca35-84c4-5b82-8c66-7e9a3dd0dbe1",
+        "9e6e7daf-52b2-5917-ba61-53f08d0d2686",
+        "50f8be3b-f901-553c-9c09-d6b3a8be0293",
+        "45a9d25a-eb2a-59a5-b7dd-06815ca997f4"
+      ]
+    }
+  ],
+  "implications": [
+    "Size, fit, and fabric doubt show up after liking. A clearer size story on saved items would cut hesitation."
+  ],
+  "interview_probes": [
+    "When you saved something recently, did other come up?",
+    "When you saved something recently, did fabric quality doubt come up?"
+  ],
+  "confidence": "medium",
+  "data_gaps": "",
+  "evidence_count": 10,
+  "themes_count": 2
+}

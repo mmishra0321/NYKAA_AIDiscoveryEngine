@@ -1,0 +1,652 @@
+{
+  "generated_at": "2026-12-02T00:39:07+00:00",
+  "kpi": "wishlist_to_purchase_30d",
+  "corpus": {
+    "relevant": 22,
+    "noise": 91,
+    "sources": {
+      "play_store": 22,
+      "app_store": 11,
+      "reddit": 18
+    },
+    "question_coverage": {
+      "q1_wishlist_motive": {
+        "docs": 4,
+        "sub_themes": 1,
+        "data_gap": null
+      },
+      "q2_conversion_blockers": {
+        "docs": 3,
+        "sub_themes": 1,
+        "data_gap": null
+      },
+      "q3_uncertainties": {
+        "docs": 12,
+        "sub_themes": 2,
+        "data_gap": null
+      },
+      "q4_postpone": {
+        "docs": 3,
+        "sub_themes": 1,
+        "data_gap": null
+      },
+      "q5_compare": {
+        "docs": 7,
+        "sub_themes": 2,
+        "data_gap": null
+      },
+      "q6_off_platform": {
+        "docs": 5,
+        "sub_themes": 2,
+        "data_gap": null
+      },
+      "q7_decision_factors": {
+        "docs": 12,
+        "sub_themes": 2,
+        "data_gap": null
+      },
+      "q8_intent_vs_bookmark": {
+        "docs": 0,
+        "sub_themes": 0,
+        "data_gap": "No named sub-theme for q8_intent_vs_bookmark (When is the wishlist genuine purchase intent vs. pure bookmarking?) in this run."
+      },
+      "q9_segments": {
+        "docs": 3,
+        "sub_themes": 1,
+        "data_gap": null
+      },
+      "q10_unmet_needs": {
+        "docs": 6,
+        "sub_themes": 1,
+        "data_gap": null
+      }
+    },
+    "classified": 22,
+    "input_count": 113
+  },
+  "questions": [
+    {
+      "id": "q1_wishlist_motive",
+      "question": "Why do users add fashion products to their wishlist?",
+      "summary": "Hi Nykaa, You literally spill the beans about their cart and wishlist with other customers out there, while they check out the products, which you need to really change this attitude. It's their honest opinion and\u2026",
+      "sub_themes": [
+        {
+          "sub_theme_id": "q1_wishlist_motive_other",
+          "question_id": "q1_wishlist_motive",
+          "name": "Other",
+          "share_of_bucket": 1.0,
+          "source_diversity": 3,
+          "sources": [
+            "app_store",
+            "play_store",
+            "reddit"
+          ],
+          "frequency": "high",
+          "severity": "low",
+          "impact_rank": 1,
+          "impact_score": 0.79,
+          "segment_skew": [
+            "repeat"
+          ],
+          "paraphrased_examples": [
+            "Hi Nykaa, You literally spill the beans about their cart and wishlist with other customers out there, while they check out the products, which you need to really change this attitude. It's their honest opinion and\u2026",
+            "Summer Dress Reccos. Summer Dresses straight from their wishlist. All of them are available on Nykaa Fashion",
+            "This is the glitchiest app made so far; it is frustrating to use. they wish-listed some items, and it took me two hours to find those products, which had offers on them. When they tried opening the wishlist icon, it\u2026"
+          ],
+          "hypothesis": "Other may delay 30-day wishlist conversion.",
+          "interview_probes": [
+            "When you saved something recently, did other come up?"
+          ],
+          "chunk_ids": [
+            "0ace7dd5-17d0-5927-b767-27ce62df59ad",
+            "6ff4c636-ddc7-525c-a30f-be02932a5ef1",
+            "0cf78cd3-a4e4-51bb-a19c-baabe2d2ca34",
+            "dbf1ca35-84c4-5b82-8c66-7e9a3dd0dbe1"
+          ]
+        }
+      ],
+      "implications": [
+        "People save to style later, compare, or wait for the right moment. Surfacing the original save reason on return-to-wishlist would likely lift 30-day conversion without making items cheaper."
+      ],
+      "interview_probes": [
+        "When you saved something recently, did other come up?"
+      ],
+      "confidence": "medium",
+      "data_gaps": "",
+      "evidence_count": 4,
+      "themes_count": 1
+    },
+    {
+      "id": "q2_conversion_blockers",
+      "question": "What prevents wishlisted products from eventually being purchased?",
+      "summary": "Misleading photos, inflated prices, and pathetic quality! \"Compared to other shopping platforms, the product quality on this app is pathetic, and the prices are artificially inflated. The items delivered look nothing\u2026",
+      "sub_themes": [
+        {
+          "sub_theme_id": "q2_conversion_blockers_other",
+          "question_id": "q2_conversion_blockers",
+          "name": "Other",
+          "share_of_bucket": 1.0,
+          "source_diversity": 2,
+          "sources": [
+            "play_store",
+            "reddit"
+          ],
+          "frequency": "high",
+          "severity": "low",
+          "impact_rank": 1,
+          "impact_score": 0.69,
+          "segment_skew": [],
+          "paraphrased_examples": [
+            "Misleading photos, inflated prices, and pathetic quality! \"Compared to other shopping platforms, the product quality on this app is pathetic, and the prices are artificially inflated. The items delivered look nothing\u2026"
+          ],
+          "hypothesis": "Other may delay 30-day wishlist conversion.",
+          "interview_probes": [
+            "When you saved something recently, did other come up?"
+          ],
+          "chunk_ids": [
+            "265a07e8-3ac2-5968-89f6-f9661cfdda02",
+            "a010c0b4-763e-581f-84e5-bef535493718",
+            "8884faa4-a6be-5b22-bd76-dde7500298a5"
+          ]
+        }
+      ],
+      "implications": [
+        "Liked items sit after fit and quality doubt. Clearing post-save uncertainty on size, fabric, and colour unblocks purchase more than another promo."
+      ],
+      "interview_probes": [
+        "When you saved something recently, did other come up?"
+      ],
+      "confidence": "medium",
+      "data_gaps": "",
+      "evidence_count": 3,
+      "themes_count": 1
+    },
+    {
+      "id": "q3_uncertainties",
+      "question": "What uncertainties remain after users have identified a product they like?",
+      "summary": "They placed an order for a saree which they had to wear to an event on 12th Oct. Placed the order on 27th Sept\u201926 and their order is still not here as they type this on 15th Oct\u201926. Still waited thinking it was\u2026",
+      "sub_themes": [
+        {
+          "sub_theme_id": "q3_uncertainties_other",
+          "question_id": "q3_uncertainties",
+          "name": "Other",
+          "share_of_bucket": 0.667,
+          "source_diversity": 3,
+          "sources": [
+            "app_store",
+            "play_store",
+            "reddit"
+          ],
+          "frequency": "high",
+          "severity": "low",
+          "impact_rank": 1,
+          "impact_score": 0.79,
+          "segment_skew": [],
+          "paraphrased_examples": [
+            "Seeing lots of negative reviews here. Not sure about the others, but for me they got their product luckily delivered before time without any issues. they had to order here as their favourite product wasn't listed on\u2026",
+            "They am extremely disappointed with the way their replacement request has been handled. they requested a replacement for their black jeans (Size 32 to Size 34) on 9 June, and despite waiting for more than a month,\u2026",
+            "They have purchased a kurta pant dress in size S and later they was not given the option to replace it with size M through the app. It used to show out of stock in the app and in the same app it used to show size M\u2026"
+          ],
+          "hypothesis": "Other may delay 30-day wishlist conversion.",
+          "interview_probes": [
+            "When you saved something recently, did other come up?"
+          ],
+          "chunk_ids": [
+            "77ed6977-8cf5-5a5a-b46e-da14387b136a",
+            "85450465-dc40-56b3-b728-ecac234e75a7",
+            "dac7282c-2229-57f5-b02e-8f1faf1d7076",
+            "8d66b367-52cb-5055-9372-f101437e8aac",
+            "e5e2327e-321d-51f6-80b4-357513e03bef",
+            "2012b34f-8eb4-53fc-a899-8032144af014",
+            "a010c0b4-763e-581f-84e5-bef535493718",
+            "8884faa4-a6be-5b22-bd76-dde7500298a5"
+          ]
+        },
+        {
+          "sub_theme_id": "q3_uncertainties_fabric_quality_doubt",
+          "question_id": "q3_uncertainties",
+          "name": "Fabric quality doubt",
+          "share_of_bucket": 0.333,
+          "source_diversity": 2,
+          "sources": [
+            "app_store",
+            "reddit"
+          ],
+          "frequency": "high",
+          "severity": "high",
+          "impact_rank": 2,
+          "impact_score": 0.7,
+          "segment_skew": [
+            "occasion_shopper",
+            "repeat"
+          ],
+          "paraphrased_examples": [
+            "They placed an order for a saree which they had to wear to an event on 12th Oct. Placed the order on 27th Sept\u201926 and their order is still not here as they type this on 15th Oct\u201926. Still waited thinking it was\u2026",
+            "A terrible experience with Nykaa. they ordered UK size 9.5 but received UK size 7. they raised a complaint, and even the replacement arrived in the same wrong size! After 15 days of emails, follow-ups, and\u2026",
+            "Instagram Account Permanently Disabled for False Reasons. Legal Remedies in India. Priya Menon, a content creator based in Pune, had spent nearly six years building an Instagram presence of over 15,000 followers.\u2026"
+          ],
+          "hypothesis": "Fabric quality doubt may delay 30-day wishlist conversion.",
+          "interview_probes": [
+            "When you saved something recently, did fabric quality doubt come up?"
+          ],
+          "chunk_ids": [
+            "dbf1ca35-84c4-5b82-8c66-7e9a3dd0dbe1",
+            "9e6e7daf-52b2-5917-ba61-53f08d0d2686",
+            "50f8be3b-f901-553c-9c09-d6b3a8be0293",
+            "45a9d25a-eb2a-59a5-b7dd-06815ca997f4"
+          ]
+        }
+      ],
+      "implications": [
+        "Size, fit, and fabric doubt show up after liking. A clearer size story on saved items would cut hesitation."
+      ],
+      "interview_probes": [
+        "When you saved something recently, did other come up?",
+        "When you saved something recently, did fabric quality doubt come up?"
+      ],
+      "confidence": "medium",
+      "data_gaps": "",
+      "evidence_count": 10,
+      "themes_count": 2
+    },
+    {
+      "id": "q4_postpone",
+      "question": "What causes users to postpone a purchase?",
+      "summary": "They am extremely disappointed with the way their replacement request has been handled. they requested a replacement for their black jeans (Size 32 to Size 34) on 9 June, and despite waiting for more than a month,\u2026",
+      "sub_themes": [
+        {
+          "sub_theme_id": "q4_postpone_other",
+          "question_id": "q4_postpone",
+          "name": "Other",
+          "share_of_bucket": 1.0,
+          "source_diversity": 2,
+          "sources": [
+            "app_store",
+            "play_store"
+          ],
+          "frequency": "high",
+          "severity": "low",
+          "impact_rank": 1,
+          "impact_score": 0.69,
+          "segment_skew": [
+            "repeat"
+          ],
+          "paraphrased_examples": [
+            "They am extremely disappointed with the way their replacement request has been handled. they requested a replacement for their black jeans (Size 32 to Size 34) on 9 June, and despite waiting for more than a month,\u2026"
+          ],
+          "hypothesis": "Other may delay 30-day wishlist conversion.",
+          "interview_probes": [
+            "When you saved something recently, did other come up?"
+          ],
+          "chunk_ids": [
+            "85450465-dc40-56b3-b728-ecac234e75a7",
+            "dac7282c-2229-57f5-b02e-8f1faf1d7076",
+            "9e6e7daf-52b2-5917-ba61-53f08d0d2686"
+          ]
+        }
+      ],
+      "implications": [
+        "Shoppers defer with later, payday, and not-sure-yet language. A non-promo reminder tied to occasion or timing beats forgetting."
+      ],
+      "interview_probes": [
+        "When you saved something recently, did other come up?"
+      ],
+      "confidence": "medium",
+      "data_gaps": "",
+      "evidence_count": 3,
+      "themes_count": 1
+    },
+    {
+      "id": "q5_compare",
+      "question": "How do users compare multiple shortlisted products?",
+      "summary": "One hell of customer service compared to other Ecoms. Not expected this service from an Indian startup serving to indians. This is by far the worst customer support they had ever faced. Not recommended to purchase\u2026",
+      "sub_themes": [
+        {
+          "sub_theme_id": "q5_compare_comparing_saved_items",
+          "question_id": "q5_compare",
+          "name": "Comparing saved items",
+          "share_of_bucket": 0.571,
+          "source_diversity": 2,
+          "sources": [
+            "app_store",
+            "play_store"
+          ],
+          "frequency": "high",
+          "severity": "medium",
+          "impact_rank": 1,
+          "impact_score": 0.78,
+          "segment_skew": [
+            "price_sensitive"
+          ],
+          "paraphrased_examples": [
+            "One hell of customer service compared to other Ecoms. Not expected this service from an Indian startup serving to indians. This is by far the worst customer support they had ever faced. Not recommended to purchase\u2026",
+            "Buying return refund all is soo easy fast and safe they like this app..it responses so fast..quality is superb as compare to other shopping apps thank you",
+            "The products are quite expensive, and the return process is very slow. There are no proper updates regarding return requests, which makes the experience frustrating. Compared to Nykaa, Myntra offers much faster\u2026"
+          ],
+          "hypothesis": "Comparing saved items may delay 30-day wishlist conversion.",
+          "interview_probes": [
+            "When you saved something recently, did comparing saved items come up?"
+          ],
+          "chunk_ids": [
+            "48f1dfe8-4b2d-58e8-a7b3-6f0389ac4a99",
+            "9ac8d6ed-e552-59b7-915e-f2fd80db2614",
+            "d08be67f-f375-59d9-815d-f74389fcbee1",
+            "420449f4-cd79-5b2c-9d36-0938a6588c46"
+          ]
+        },
+        {
+          "sub_theme_id": "q5_compare_other",
+          "question_id": "q5_compare",
+          "name": "Other",
+          "share_of_bucket": 0.429,
+          "source_diversity": 2,
+          "sources": [
+            "app_store",
+            "play_store"
+          ],
+          "frequency": "high",
+          "severity": "low",
+          "impact_rank": 2,
+          "impact_score": 0.591,
+          "segment_skew": [],
+          "paraphrased_examples": [
+            "Misleading photos, inflated prices, and pathetic quality! \"Compared to other shopping platforms, the product quality on this app is pathetic, and the prices are artificially inflated. The items delivered look nothing\u2026"
+          ],
+          "hypothesis": "Other may delay 30-day wishlist conversion.",
+          "interview_probes": [
+            "When you saved something recently, did other come up?"
+          ],
+          "chunk_ids": [
+            "8d66b367-52cb-5055-9372-f101437e8aac",
+            "265a07e8-3ac2-5968-89f6-f9661cfdda02",
+            "2012b34f-8eb4-53fc-a899-8032144af014"
+          ]
+        }
+      ],
+      "implications": [
+        "Shoppers hold two or more saved items before deciding. A side-by-side of saved pieces would reduce stalled shortlists."
+      ],
+      "interview_probes": [
+        "When you saved something recently, did comparing saved items come up?",
+        "When you saved something recently, did other come up?"
+      ],
+      "confidence": "medium",
+      "data_gaps": "",
+      "evidence_count": 7,
+      "themes_count": 2
+    },
+    {
+      "id": "q6_off_platform",
+      "question": "What information do users seek outside Nykaa Fashion before purchasing?",
+      "summary": "Seeking Growth Co-Founder / Operator for Premium Streetwear Brand (\u20b95L - \u20b925L Investment for 5-10% Equity). Hello folks, they recently launched an independent, premium Indian streetwear brand. We specialise in\u2026",
+      "sub_themes": [
+        {
+          "sub_theme_id": "q6_off_platform_youtube_haul",
+          "question_id": "q6_off_platform",
+          "name": "YouTube / haul research before convert",
+          "share_of_bucket": 0.6,
+          "source_diversity": 2,
+          "sources": [
+            "play_store",
+            "reddit"
+          ],
+          "frequency": "high",
+          "severity": "medium",
+          "impact_rank": 1,
+          "impact_score": 0.78,
+          "segment_skew": [],
+          "paraphrased_examples": [
+            "Extremely bad experience..not once but multiple times. One should never buy from Nykaa. they would write on social media and make a video of their bad experience and upload it on their YouTube channel, instagram,\u2026",
+            "Seeking Growth Co-Founder / Operator for Premium Streetwear Brand (\u20b95L - \u20b925L Investment for 5-10% Equity). Hello folks, they recently launched an independent, premium Indian streetwear brand. We specialise in\u2026",
+            "Seeking Growth Co-Founder / Operator for Premium Streetwear Brand (\u20b95L - \u20b925L Investment for 5-10% Equity). Hello folks, they recently launched **Ola Le'ale'a** (\"**Fun Life**\" in Hawaiian). We are an independent,\u2026"
+          ],
+          "hypothesis": "YouTube / haul research before convert may delay 30-day wishlist conversion.",
+          "interview_probes": [
+            "When you saved something recently, did youtube / haul research before convert come up?"
+          ],
+          "chunk_ids": [
+            "b3d0c90d-15a4-5ed2-8d9d-9172bee7f305",
+            "a010c0b4-763e-581f-84e5-bef535493718",
+            "8884faa4-a6be-5b22-bd76-dde7500298a5"
+          ]
+        },
+        {
+          "sub_theme_id": "q6_off_platform_other",
+          "question_id": "q6_off_platform",
+          "name": "Other",
+          "share_of_bucket": 0.4,
+          "source_diversity": 1,
+          "sources": [
+            "reddit"
+          ],
+          "frequency": "high",
+          "severity": "low",
+          "impact_rank": 2,
+          "impact_score": 0.457,
+          "segment_skew": [
+            "occasion_shopper",
+            "repeat"
+          ],
+          "paraphrased_examples": [
+            "Instagram Account Permanently Disabled for False Reasons. Legal Remedies in India. Priya Menon, a content creator based in Pune, had spent nearly six years building an Instagram presence of over 15,000 followers.\u2026"
+          ],
+          "hypothesis": "Other may delay 30-day wishlist conversion.",
+          "interview_probes": [
+            "When you saved something recently, did other come up?"
+          ],
+          "chunk_ids": [
+            "50f8be3b-f901-553c-9c09-d6b3a8be0293",
+            "45a9d25a-eb2a-59a5-b7dd-06815ca997f4"
+          ]
+        }
+      ],
+      "implications": [
+        "YouTube, Instagram, and friends are checked before converting a save. In-app proof such as hauls and try-ons should be reachable from the wishlist."
+      ],
+      "interview_probes": [
+        "When you saved something recently, did youtube / haul research before convert come up?",
+        "When you saved something recently, did other come up?"
+      ],
+      "confidence": "medium",
+      "data_gaps": "",
+      "evidence_count": 5,
+      "themes_count": 2
+    },
+    {
+      "id": "q7_decision_factors",
+      "question": "What role do fit, size, styling, price, reviews, occasion, and social validation play?",
+      "summary": "They have ordered jockey shorts and the product looks completely different, not even matching the min expectations, i have asked them for replacement with other color or refund , they have been following up with them\u2026",
+      "sub_themes": [
+        {
+          "sub_theme_id": "q7_decision_factors_other",
+          "question_id": "q7_decision_factors",
+          "name": "Other",
+          "share_of_bucket": 0.667,
+          "source_diversity": 3,
+          "sources": [
+            "app_store",
+            "play_store",
+            "reddit"
+          ],
+          "frequency": "high",
+          "severity": "low",
+          "impact_rank": 1,
+          "impact_score": 0.79,
+          "segment_skew": [],
+          "paraphrased_examples": [
+            "Fake products and overly charged on each products compare to other shopping platform",
+            "Extremely disappointed with [handle]! Ordered an H&M jeans, but received a completely wrong shade and a defective size. even though it says Size 16, the fitting is completely off and abnormally small. \u200bPlaced a\u2026",
+            "They have ordered jockey shorts and the product looks completely different, not even matching the min expectations, i have asked them for replacement with other color or refund , they have been following up with them\u2026"
+          ],
+          "hypothesis": "Other may delay 30-day wishlist conversion.",
+          "interview_probes": [
+            "When you saved something recently, did other come up?"
+          ],
+          "chunk_ids": [
+            "77ed6977-8cf5-5a5a-b46e-da14387b136a",
+            "85450465-dc40-56b3-b728-ecac234e75a7",
+            "dac7282c-2229-57f5-b02e-8f1faf1d7076",
+            "8d66b367-52cb-5055-9372-f101437e8aac",
+            "e5e2327e-321d-51f6-80b4-357513e03bef",
+            "2012b34f-8eb4-53fc-a899-8032144af014",
+            "a010c0b4-763e-581f-84e5-bef535493718",
+            "8884faa4-a6be-5b22-bd76-dde7500298a5"
+          ]
+        },
+        {
+          "sub_theme_id": "q7_decision_factors_fabric_quality_doubt",
+          "question_id": "q7_decision_factors",
+          "name": "Fabric quality doubt",
+          "share_of_bucket": 0.333,
+          "source_diversity": 2,
+          "sources": [
+            "app_store",
+            "reddit"
+          ],
+          "frequency": "high",
+          "severity": "high",
+          "impact_rank": 2,
+          "impact_score": 0.7,
+          "segment_skew": [
+            "occasion_shopper",
+            "repeat"
+          ],
+          "paraphrased_examples": [
+            "Hey everyone! \ud83d\udc4b Welcome to this space dedicated to all things fashion from r/NykaaFashion. Hey everyone! they're u/New\\_Moms\\_BumpTales, a founding moderator of r/NykaaFashion. This is our new home for all things\u2026"
+          ],
+          "hypothesis": "Fabric quality doubt may delay 30-day wishlist conversion.",
+          "interview_probes": [
+            "When you saved something recently, did fabric quality doubt come up?"
+          ],
+          "chunk_ids": [
+            "dbf1ca35-84c4-5b82-8c66-7e9a3dd0dbe1",
+            "9e6e7daf-52b2-5917-ba61-53f08d0d2686",
+            "50f8be3b-f901-553c-9c09-d6b3a8be0293",
+            "45a9d25a-eb2a-59a5-b7dd-06815ca997f4"
+          ]
+        }
+      ],
+      "implications": [
+        "Fit, size, reviews, occasion, and price-as-signal show up together. Surface those factors on the saved item rather than pushing markdowns."
+      ],
+      "interview_probes": [
+        "When you saved something recently, did other come up?",
+        "When you saved something recently, did fabric quality doubt come up?"
+      ],
+      "confidence": "medium",
+      "data_gaps": "",
+      "evidence_count": 12,
+      "themes_count": 2
+    },
+    {
+      "id": "q8_intent_vs_bookmark",
+      "question": "When is the wishlist genuine purchase intent vs. pure bookmarking?",
+      "summary": "No quantified, evidence-backed sub-theme in this run. Treat as an explicit data_gap until more wishlist language is classified.",
+      "sub_themes": [],
+      "implications": [],
+      "interview_probes": [
+        "Walk me through the last Nykaa Fashion item you saved but did not buy in 30 days. Did this come up: When is the wishlist genuine purchase intent vs. pure bookmarking?"
+      ],
+      "confidence": "low",
+      "data_gaps": "No indexed evidence for q8_intent_vs_bookmark.",
+      "evidence_count": 0,
+      "themes_count": 0
+    },
+    {
+      "id": "q9_segments",
+      "question": "How do these behaviours differ across user segments?",
+      "summary": "They placed an order for a saree which they had to wear to an event on 12th Oct. Placed the order on 27th Sept\u201926 and their order is still not here as they type this on 15th Oct\u201926. Still waited thinking it was\u2026",
+      "sub_themes": [
+        {
+          "sub_theme_id": "q9_segments_fabric_quality_doubt",
+          "question_id": "q9_segments",
+          "name": "Fabric quality doubt",
+          "share_of_bucket": 1.0,
+          "source_diversity": 2,
+          "sources": [
+            "app_store",
+            "reddit"
+          ],
+          "frequency": "high",
+          "severity": "high",
+          "impact_rank": 1,
+          "impact_score": 0.9,
+          "segment_skew": [
+            "repeat"
+          ],
+          "paraphrased_examples": [
+            "They placed an order for a saree which they had to wear to an event on 12th Oct. Placed the order on 27th Sept\u201926 and their order is still not here as they type this on 15th Oct\u201926. Still waited thinking it was\u2026"
+          ],
+          "hypothesis": "Fabric quality doubt may delay 30-day wishlist conversion.",
+          "interview_probes": [
+            "When you saved something recently, did fabric quality doubt come up?"
+          ],
+          "chunk_ids": [
+            "dbf1ca35-84c4-5b82-8c66-7e9a3dd0dbe1",
+            "9e6e7daf-52b2-5917-ba61-53f08d0d2686",
+            "50f8be3b-f901-553c-9c09-d6b3a8be0293"
+          ]
+        }
+      ],
+      "implications": [
+        "First-time vs repeat buyers and category (ethnic, western, footwear) change the doubt. Segment-aware fit help on saved items would lift 30-day purchase unevenly."
+      ],
+      "interview_probes": [
+        "When you saved something recently, did fabric quality doubt come up?"
+      ],
+      "confidence": "medium",
+      "data_gaps": "",
+      "evidence_count": 3,
+      "themes_count": 1
+    },
+    {
+      "id": "q10_unmet_needs",
+      "question": "What unmet needs emerge consistently across many independent sources?",
+      "summary": "They placed an order for a saree which they had to wear to an event on 12th Oct. Placed the order on 27th Sept\u201926 and their order is still not here as they type this on 15th Oct\u201926. Still waited thinking it was\u2026",
+      "sub_themes": [
+        {
+          "sub_theme_id": "q10_unmet_needs_fabric_quality_doubt",
+          "question_id": "q10_unmet_needs",
+          "name": "Fabric quality doubt",
+          "share_of_bucket": 0.273,
+          "source_diversity": 3,
+          "sources": [
+            "app_store",
+            "play_store",
+            "reddit"
+          ],
+          "frequency": "high",
+          "severity": "high",
+          "impact_rank": 1,
+          "impact_score": 0.745,
+          "segment_skew": [],
+          "paraphrased_examples": [
+            "They placed an order for a saree which they had to wear to an event on 12th Oct. Placed the order on 27th Sept\u201926 and their order is still not here as they type this on 15th Oct\u201926. Still waited thinking it was\u2026"
+          ],
+          "hypothesis": "Recurs across independent sources. Treat as a high-confidence unmet need.",
+          "interview_probes": [
+            "Have you seen this same gap on more than one channel?"
+          ],
+          "chunk_ids": [
+            "dbf1ca35-84c4-5b82-8c66-7e9a3dd0dbe1",
+            "9e6e7daf-52b2-5917-ba61-53f08d0d2686",
+            "50f8be3b-f901-553c-9c09-d6b3a8be0293",
+            "45a9d25a-eb2a-59a5-b7dd-06815ca997f4",
+            "265a07e8-3ac2-5968-89f6-f9661cfdda02",
+            "0cf78cd3-a4e4-51bb-a19c-baabe2d2ca34"
+          ]
+        }
+      ],
+      "implications": [
+        "The same gap appearing across three or more independent sources is a high-confidence unmet need. Fix that cross-source friction first."
+      ],
+      "interview_probes": [
+        "Have you seen this same gap on more than one channel?"
+      ],
+      "confidence": "medium",
+      "data_gaps": "",
+      "evidence_count": 6,
+      "themes_count": 1
+    }
+  ]
+}

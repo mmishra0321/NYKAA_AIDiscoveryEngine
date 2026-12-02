@@ -1,0 +1,79 @@
+{
+  "id": "q5_compare",
+  "question": "How do users compare multiple shortlisted products?",
+  "summary": "One hell of customer service compared to other Ecoms. Not expected this service from an Indian startup serving to indians. This is by far the worst customer support they had ever faced. Not recommended to purchase\u2026",
+  "sub_themes": [
+    {
+      "sub_theme_id": "q5_compare_comparing_saved_items",
+      "question_id": "q5_compare",
+      "name": "Comparing saved items",
+      "share_of_bucket": 0.571,
+      "source_diversity": 2,
+      "sources": [
+        "app_store",
+        "play_store"
+      ],
+      "frequency": "high",
+      "severity": "medium",
+      "impact_rank": 1,
+      "impact_score": 0.78,
+      "segment_skew": [
+        "price_sensitive"
+      ],
+      "paraphrased_examples": [
+        "One hell of customer service compared to other Ecoms. Not expected this service from an Indian startup serving to indians. This is by far the worst customer support they had ever faced. Not recommended to purchase\u2026",
+        "Buying return refund all is soo easy fast and safe they like this app..it responses so fast..quality is superb as compare to other shopping apps thank you",
+        "The products are quite expensive, and the return process is very slow. There are no proper updates regarding return requests, which makes the experience frustrating. Compared to Nykaa, Myntra offers much faster\u2026"
+      ],
+      "hypothesis": "Comparing saved items may delay 30-day wishlist conversion.",
+      "interview_probes": [
+        "When you saved something recently, did comparing saved items come up?"
+      ],
+      "chunk_ids": [
+        "48f1dfe8-4b2d-58e8-a7b3-6f0389ac4a99",
+        "9ac8d6ed-e552-59b7-915e-f2fd80db2614",
+        "d08be67f-f375-59d9-815d-f74389fcbee1",
+        "420449f4-cd79-5b2c-9d36-0938a6588c46"
+      ]
+    },
+    {
+      "sub_theme_id": "q5_compare_other",
+      "question_id": "q5_compare",
+      "name": "Other",
+      "share_of_bucket": 0.429,
+      "source_diversity": 2,
+      "sources": [
+        "app_store",
+        "play_store"
+      ],
+      "frequency": "high",
+      "severity": "low",
+      "impact_rank": 2,
+      "impact_score": 0.591,
+      "segment_skew": [],
+      "paraphrased_examples": [
+        "Misleading photos, inflated prices, and pathetic quality! \"Compared to other shopping platforms, the product quality on this app is pathetic, and the prices are artificially inflated. The items delivered look nothing\u2026"
+      ],
+      "hypothesis": "Other may delay 30-day wishlist conversion.",
+      "interview_probes": [
+        "When you saved something recently, did other come up?"
+      ],
+      "chunk_ids": [
+        "8d66b367-52cb-5055-9372-f101437e8aac",
+        "265a07e8-3ac2-5968-89f6-f9661cfdda02",
+        "2012b34f-8eb4-53fc-a899-8032144af014"
+      ]
+    }
+  ],
+  "implications": [
+    "Shoppers hold two or more saved items before deciding. A side-by-side of saved pieces would reduce stalled shortlists."
+  ],
+  "interview_probes": [
+    "When you saved something recently, did comparing saved items come up?",
+    "When you saved something recently, did other come up?"
+  ],
+  "confidence": "medium",
+  "data_gaps": "",
+  "evidence_count": 7,
+  "themes_count": 2
+}

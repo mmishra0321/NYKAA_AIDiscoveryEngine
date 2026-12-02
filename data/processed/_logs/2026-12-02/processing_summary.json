@@ -1,0 +1,77 @@
+{
+  "run_date": "2026-12-02",
+  "finished_at": "2026-12-02T00:38:38+00:00",
+  "mode": "groq",
+  "cluster_backend": "ngram",
+  "input_count": 113,
+  "cleaned_count": 113,
+  "relevance": {
+    "logistics_noise": 46,
+    "other": 45,
+    "wishlist_signal": 22
+  },
+  "classified": 22,
+  "with_q1_q9": 21,
+  "majority_labeled": true,
+  "chunks": 22,
+  "sub_themes": 13,
+  "q10_themes": 1,
+  "question_coverage": {
+    "q1_wishlist_motive": {
+      "docs": 4,
+      "sub_themes": 1,
+      "data_gap": null
+    },
+    "q2_conversion_blockers": {
+      "docs": 3,
+      "sub_themes": 1,
+      "data_gap": null
+    },
+    "q3_uncertainties": {
+      "docs": 12,
+      "sub_themes": 2,
+      "data_gap": null
+    },
+    "q4_postpone": {
+      "docs": 3,
+      "sub_themes": 1,
+      "data_gap": null
+    },
+    "q5_compare": {
+      "docs": 7,
+      "sub_themes": 2,
+      "data_gap": null
+    },
+    "q6_off_platform": {
+      "docs": 5,
+      "sub_themes": 2,
+      "data_gap": null
+    },
+    "q7_decision_factors": {
+      "docs": 12,
+      "sub_themes": 2,
+      "data_gap": null
+    },
+    "q8_intent_vs_bookmark": {
+      "docs": 0,
+      "sub_themes": 0,
+      "data_gap": "No named sub-theme for q8_intent_vs_bookmark (When is the wishlist genuine purchase intent vs. pure bookmarking?) in this run."
+    },
+    "q9_segments": {
+      "docs": 3,
+      "sub_themes": 1,
+      "data_gap": null
+    },
+    "q10_unmet_needs": {
+      "docs": 6,
+      "sub_themes": 1,
+      "data_gap": null
+    }
+  },
+  "pii_hits": 0,
+  "limitations": [
+    "Classifier never assigns q10; Q10 is computed from slugs in 3+ sources.",
+    "Stub mode uses keyword heuristics; Groq is the production classifier.",
+    "MiniLM clustering requires sentence-transformers; otherwise n-gram cosine."
+  ]
+}
