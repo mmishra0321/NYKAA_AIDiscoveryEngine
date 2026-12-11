@@ -1,0 +1,13 @@
+{
+  "id": 48889656560,
+  "status": "completed",
+  "conclusion": "failure",
+  "event": "schedule",
+  "display_title": "Ingest Classify Index Nykaa Fashion",
+  "created_at": "",
+  "updated_at": "2026-12-11T22:36:58Z",
+  "run_started_at": "",
+  "html_url": "https://github.com/mmishra0321/NYKAA_AIDiscoveryEngine/actions/runs/48889656560",
+  "head_branch": "main",
+  "actor": "mmishra0321"
+}
